@@ -1,21 +1,171 @@
-# 💫 About Me:
-Hi there 👋 I’m Julius!<br><br>🛠️ I’m currently working on  <br>Building and improving modern websites, converting designs into fully coded pages, and refining front end performance and usability.<br><br>🤝 I’m looking to collaborate on  <br>Front end projects, website redesigns, and products that focus on clean and user friendly experiences.<br><br>🤲 I’m looking for help with  <br>Learning better workflows, performance optimization, and keeping up with modern front end best practices.<br><br>🌱 I’m currently learning  <br>New tools, frameworks, and techniques to continuously improve how I build for the web.<br><br>💬 Ask me about  <br>Front end development, responsive design, turning designs into code, and working with designers and back end developers.<br><br>⚡ Fun fact  <br>I work best in a very quiet environment. Even small noises can break my focus when ideas are flowing. I also love a clean workspace and prefer minimal setups without unnecessary clutter.<br><br>📫 How to reach me  <br>You can reach me by scheduling an appointment through my website, connecting with me on LinkedIn, or sending me an email via Gmail.<br><br>Tools I use<br>I mainly work with HTML, CSS, JavaScript, and modern front end frameworks and libraries. I also use tools like GitHub, VS Code, and design collaboration tools to keep projects organized and running smoothly.<br>
+<div align="center">
+  <img src="assets/hero.svg" width="100%" alt="Julius Matro (Xavon-art) — Freelance builder. Builds automations and SaaS websites that work for you. Open for work, taking briefs for 2026.">
+</div>
 
+<p align="center">
+  <a href="#about"><b>About</b></a> &nbsp;·&nbsp;
+  <a href="#services"><b>Services</b></a> &nbsp;·&nbsp;
+  <a href="#stack"><b>Stack</b></a> &nbsp;·&nbsp;
+  <a href="#process"><b>Process</b></a> &nbsp;·&nbsp;
+  <a href="#commits"><b>Commits</b></a> &nbsp;·&nbsp;
+  <a href="#contact"><b>Contact</b></a>
+</p>
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.gg/f5fcxxGu) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/matters_3301) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juliusdev) [![Codepen](https://img.shields.io/badge/Codepen-000000?logo=codepen&logoColor=white)](https://[codepen.io/Xavon]([https://codepen.io/Xavon-art)](https://codepen.io/Xavon-art)) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:juliusmatro01@gmail.com) 
+<img src="assets/divider.svg" width="100%" alt="">
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Apache Hive](https://img.shields.io/badge/Apache%20Hive-FDEE21?style=for-the-badge&logo=apachehive&logoColor=black) ![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white) ![JavaFX](https://img.shields.io/badge/javafx-%23FF0000.svg?style=for-the-badge&logo=javafx&logoColor=white) ![Jasmine](https://img.shields.io/badge/jasmine-%238A4182.svg?style=for-the-badge&logo=jasmine&logoColor=white) ![Framework7](https://img.shields.io/badge/framework7-%23EE350F.svg?style=for-the-badge&logo=framework7&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Webpack](https://img.shields.io/badge/webpack-%238DD6F9.svg?style=for-the-badge&logo=webpack&logoColor=black) ![Semantic UI React](https://img.shields.io/badge/Semantic%20UI%20React-%2335BDB2.svg?style=for-the-badge&logo=SemanticUIReact&logoColor=white) ![Astro](https://img.shields.io/badge/astro-%232C2052.svg?style=for-the-badge&logo=astro&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Appwrite](https://img.shields.io/badge/Appwrite-%23FD366E.svg?style=for-the-badge&logo=appwrite&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![Dribbble](https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=Twilio&logoColor=white) ![Zigbee](https://img.shields.io/badge/zigbee-%23EB0443.svg?style=for-the-badge&logo=zigbee&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Xavon-art&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Xavon-art&theme=tokyonight&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Xavon-art&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<a name="about"></a>
+## 👾 Player 1 — About me
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Xavon-art&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+<table>
+<tr>
+<td width="38%" valign="top" align="center">
+  <img src="assets/gameboy.svg" width="100%" alt="Pixel-art Game Boy showing the pixel avatar of Julius Matro">
+  <br>
+  <sub><b>XAVON-ART · PLAYER 1 · READY</b></sub>
+</td>
+<td valign="top">
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+### Hi, I'm Julius Matro 👋
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+**Freelance automation &amp; SaaS builder** — Philippines 🇵🇭 · UTC+8
+
+I build **automations and SaaS websites that work for you** — turning the work you shouldn't repeat into clean, reliable systems that you fully own.
+
+- 🎯 **Problem first. Simple fix next.** The simplest real fix comes before any code.
+- 🧩 **What I do:** workflow automation, AI chatbots &amp; assistants, custom tools &amp; dashboards, and SaaS websites.
+- 🤝 **Who I help:** small businesses &amp; owners who need a reliable builder.
+- 🔑 **You own everything I build** — the accounts, the files, and the docs.
+- 🛟 **Support included:** 14 days of support after full system hand-off.
+- 🎮 **Status:** open for work — taking briefs for 2026.
+
+</td>
+</tr>
+</table>
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+<a name="services"></a>
+## 🛠️ What I build
+
+> *"Automate the work you shouldn't repeat. Build the SaaS you actually need."*
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<b>⚙️ Workflow automation</b><br>
+Connect the tools you already use so the boring, repetitive steps run themselves.
+</td>
+<td width="50%" valign="top">
+<b>🤖 AI chatbots &amp; assistants</b><br>
+Assistants that answer, follow up, and take the busywork off your plate.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<b>🧰 Custom tools &amp; dashboards</b><br>
+Small, focused tools that make your day-to-day operations cleaner and clearer.
+</td>
+<td width="50%" valign="top">
+<b>🚀 SaaS websites</b><br>
+The web app you actually need — built to fit how you work, handed off ready to own.
+</td>
+</tr>
+</table>
+
+**The result:** less manual work · faster follow-ups · cleaner operations.
+
+> 🎮 **Live build:** [Xavon Convert HQ](https://xavon-art.github.io/xavon-convert-hq/) — an all-in-one file converter hub. [Try it →](https://xavon-art.github.io/xavon-convert-hq/)
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+<a name="stack"></a>
+## 🧰 Tech stack
+
+<p align="center"><sub><b>LANGUAGES &amp; TOOLS I USE</b></sub></p>
+
+<table align="center">
+<tr>
+<td align="center" width="11%"><img src="https://cdn.jsdelivr.net/gh/qkrdmstlr3/techstack-generator@master/static/js-icon.svg" width="74" alt="JavaScript"><br><sub><b>JavaScript</b></sub></td>
+<td align="center" width="11%"><img src="https://cdn.jsdelivr.net/gh/qkrdmstlr3/techstack-generator@master/static/ts-icon.svg" width="74" alt="TypeScript"><br><sub><b>TypeScript</b></sub></td>
+<td align="center" width="11%"><img src="https://cdn.jsdelivr.net/gh/qkrdmstlr3/techstack-generator@master/static/python-icon.svg" width="74" alt="Python"><br><sub><b>Python</b></sub></td>
+<td align="center" width="11%"><img src="https://cdn.jsdelivr.net/gh/qkrdmstlr3/techstack-generator@master/static/csharp-icon.svg" width="74" alt="C#"><br><sub><b>C#</b></sub></td>
+<td align="center" width="11%"><img src="https://cdn.jsdelivr.net/gh/qkrdmstlr3/techstack-generator@master/static/react-icon.svg" width="74" alt="React"><br><sub><b>React</b></sub></td>
+<td align="center" width="11%"><img src="https://cdn.jsdelivr.net/gh/qkrdmstlr3/techstack-generator@master/static/restapi-icon.svg" width="74" alt="REST API"><br><sub><b>REST API</b></sub></td>
+<td align="center" width="11%"><img src="https://cdn.jsdelivr.net/gh/qkrdmstlr3/techstack-generator@master/static/mysql-icon.svg" width="74" alt="MySQL"><br><sub><b>MySQL</b></sub></td>
+<td align="center" width="11%"><img src="https://cdn.jsdelivr.net/gh/qkrdmstlr3/techstack-generator@master/static/docker-icon.svg" width="74" alt="Docker"><br><sub><b>Docker</b></sub></td>
+<td align="center" width="11%"><img src="https://cdn.jsdelivr.net/gh/qkrdmstlr3/techstack-generator@master/static/github-icon.svg" width="74" alt="GitHub"><br><sub><b>GitHub</b></sub></td>
+</tr>
+</table>
+
+<p align="center"><sub><b>THE REST OF THE KIT — INSERT CARTRIDGE</b></sub></p>
+
+<table align="center">
+<tr>
+<td align="center" width="12%"><img src="assets/cart-html5.svg" width="76" alt="HTML5 cartridge"></td>
+<td align="center" width="12%"><img src="assets/cart-css3.svg" width="76" alt="CSS3 cartridge"></td>
+<td align="center" width="12%"><img src="assets/cart-php.svg" width="76" alt="PHP cartridge"></td>
+<td align="center" width="12%"><img src="assets/cart-apps-script.svg" width="76" alt="Google Apps Script cartridge"></td>
+<td align="center" width="12%"><img src="assets/cart-make.svg" width="76" alt="Make cartridge"></td>
+<td align="center" width="12%"><img src="assets/cart-n8n.svg" width="76" alt="n8n cartridge"></td>
+<td align="center" width="12%"><img src="assets/cart-zapier.svg" width="76" alt="Zapier cartridge"></td>
+<td align="center" width="12%"><img src="assets/cart-ai.svg" width="76" alt="AI assistants cartridge"></td>
+</tr>
+</table>
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+<a name="process"></a>
+## 🗺️ How it works
+
+<img src="assets/process.svg" width="100%" alt="Process: Ask, Map, Build, Hand off — Problem first. Simple fix next.">
+
+1. **Ask** — Tell me the boring, repetitive work.
+2. **Map** — We scope the simplest real fix.
+3. **Build** — I build it; you see the progress.
+4. **Hand off** — You own it. 14 days of support included.
+
+<sub>Quoted per project · you own the accounts, files, and docs · 14-day support after full hand-off.</sub>
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+<a name="commits"></a>
+## 🕹️ Commits — Pac-Man mode
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Xavon-art/Xavon-art/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Xavon-art/Xavon-art/output/pacman-contribution-graph.svg">
+    <img alt="Pac-Man contribution graph for Xavon-art" src="https://raw.githubusercontent.com/Xavon-art/Xavon-art/output/pacman-contribution-graph.svg">
+  </picture>
+</p>
+
+<p align="center"><sub><b>Every commit feeds Pac-Man.</b> The graph rebuilds itself daily at 00:00 UTC.</sub></p>
+
+<details>
+<summary><b>🎁 Bonus level — open Breakout mode</b></summary>
+<br>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Xavon-art/Xavon-art/output/breakout-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Xavon-art/Xavon-art/output/breakout-contribution-graph.svg">
+    <img alt="Breakout contribution graph for Xavon-art" src="https://raw.githubusercontent.com/Xavon-art/Xavon-art/output/breakout-contribution-graph.svg">
+  </picture>
+</p>
+</details>
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+<a name="contact"></a>
+## 📮 Press Start — Contact
+
+<p align="center">
+  <a href="https://juliusmatro.pages.dev/"><img src="https://img.shields.io/badge/PORTFOLIO-juliusmatro.pages.dev-f5f23d?style=for-the-badge&labelColor=0f380f&logo=googlechrome&logoColor=f5f23d" alt="Portfolio — juliusmatro.pages.dev"></a>
+  <a href="mailto:Juliusmatro02@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Juliusmatro02@gmail.com-f5f23d?style=for-the-badge&labelColor=0f380f&logo=gmail&logoColor=f5f23d" alt="Email Juliusmatro02@gmail.com"></a>
+  <a href="https://github.com/Xavon-art"><img src="https://img.shields.io/badge/GITHUB-Xavon--art-9bbc0f?style=for-the-badge&labelColor=0f380f&logo=github&logoColor=9bbc0f" alt="GitHub Xavon-art"></a>
+</p>
+
+<p align="center"><b>Open for work · Taking briefs for 2026 · Philippines (UTC+8)</b></p>
+
+<div align="center">
+  <img src="assets/footer.svg" width="100%" alt="Thanks for playing. Press Start on your next project.">
+</div>

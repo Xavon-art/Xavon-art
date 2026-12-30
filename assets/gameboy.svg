@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 500" width="420" height="500" role="img" aria-label="Pixel-art Game Boy showing the pixel avatar of Xavon-art">
+<defs>
+  <style>
+    @keyframes gfloat { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-6px) } }
+    @keyframes gpulse { 0%,100% { opacity: 1 } 50% { opacity: 0.25 } }
+    @keyframes gblink { 0%,49% { opacity: 1 } 50%,100% { opacity: 0 } }
+    .dev { animation: gfloat 3.6s ease-in-out infinite; }
+    .led { animation: gpulse 1.4s ease-in-out infinite; }
+    .curs { animation: gblink 1s steps(1,end) infinite; }
+    text { font-family: 'Courier New', Courier, monospace; font-weight: bold; }
+  </style>
+  <filter id="gsh" x="-20%" y="-20%" width="140%" height="140%">
+    <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.35"/>
+  </filter>
+</defs>
+<g class="dev">
+  <g filter="url(#gsh)">
+    <rect x="36" y="24" width="348" height="452" rx="30" fill="#d7dbcf" stroke="#9fa894" stroke-width="3"/>
+  </g>
+  <!-- top groove -->
+  <rect x="60" y="30" width="150" height="4" rx="2" fill="#bcc3b3"/>
+  <rect x="216" y="30" width="76" height="4" rx="2" fill="#bcc3b3"/>
+
+  <!-- screen bezel -->
+  <rect x="74" y="60" width="272" height="218" rx="14" fill="#2b302b" stroke="#1a1f1a" stroke-width="3"/>
+  <line x1="100" y1="70" x2="320" y2="70" stroke="#7b2d5e" stroke-width="2"/>
+  <line x1="100" y1="74" x2="320" y2="74" stroke="#2d4f7b" stroke-width="2"/>
+  <!-- power led -->
+  <circle cx="87" cy="170" r="4.5" fill="#ff3355" class="led"/>
+  <!-- screen -->
+  <rect x="98" y="90" width="224" height="168" rx="6" fill="#9bbc0f"/>
+  <image x="130" y="94" width="160" height="160" href="data:image/png;base64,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" style="image-rendering:pixelated"/>
+  <!-- screen glass -->
+  <polygon points="130,94 178,94 130,164" fill="#ffffff" opacity="0.07"/>
+
+  <!-- brand text -->
+  <text x="210" y="320" text-anchor="middle" font-size="27" font-style="italic" fill="#1d2a1d" letter-spacing="4">XAVON-ART</text>
+  <text x="210" y="336" text-anchor="middle" font-size="8.5" fill="#4a5a48" letter-spacing="2.4">PORTFOLIO BOY &#183; DOT MATRIX</text>
+
+  <!-- D-pad -->
+  <rect x="107" y="374" width="24" height="58" rx="3" fill="#2b302b"/>
+  <rect x="90" y="391" width="58" height="24" rx="3" fill="#2b302b"/>
+  <circle cx="119" cy="403" r="7" fill="#3a403a"/>
+  <polygon points="119,378 114,385 124,385" fill="#4a524a"/>
+  <polygon points="119,428 114,421 124,421" fill="#4a524a"/>
+  <polygon points="94,403 101,398 101,408" fill="#4a524a"/>
+  <polygon points="144,403 137,398 137,408" fill="#4a524a"/>
+
+  <!-- A / B buttons -->
+  <g transform="rotate(-22 286 410)"><circle cx="286" cy="410" r="19" fill="#c0295c" stroke="#8a1b41" stroke-width="2"/><ellipse cx="280" cy="403" rx="7" ry="4" fill="#ffffff" opacity="0.18"/></g>
+  <g transform="rotate(-22 332 390)"><circle cx="332" cy="390" r="19" fill="#c0295c" stroke="#8a1b41" stroke-width="2"/><ellipse cx="326" cy="383" rx="7" ry="4" fill="#ffffff" opacity="0.18"/></g>
+  <text x="286" y="415" text-anchor="middle" font-size="13" fill="#7a1636">B</text>
+  <text x="332" y="395" text-anchor="middle" font-size="13" fill="#7a1636">A</text>
+
+  <!-- start / select -->
+  <g transform="rotate(-24 196 446)"><rect x="174" y="441" width="44" height="11" rx="5.5" fill="#7d8778" stroke="#5f695b" stroke-width="1.5"/></g>
+  <g transform="rotate(-24 240 446)"><rect x="218" y="441" width="44" height="11" rx="5.5" fill="#7d8778" stroke="#5f695b" stroke-width="1.5"/></g>
+  <text x="186" y="466" text-anchor="middle" font-size="7" fill="#4a5a48" letter-spacing="1">SELECT</text>
+  <text x="242" y="459" text-anchor="middle" font-size="7" fill="#4a5a48" letter-spacing="1">START</text>
+
+  <!-- speaker -->
+  <g stroke="#8f988a" stroke-width="3" stroke-linecap="round">
+    <line x1="302" y1="444" x2="338" y2="464"/>
+    <line x1="309" y1="436" x2="346" y2="457"/>
+    <line x1="317" y1="428" x2="354" y2="450"/>
+    <line x1="325" y1="421" x2="361" y2="442"/>
+    <line x1="333" y1="414" x2="367" y2="435"/>
+  </g>
+
+  <!-- tiny label tag -->
+  <g transform="translate(300,58) rotate(12)">
+    <rect x="0" y="0" width="70" height="20" rx="3" fill="#0f380f" stroke="#9bbc0f" stroke-width="1.5"/>
+    <text x="35" y="14" text-anchor="middle" font-size="9" fill="#f5f23d" letter-spacing="1.2">PLAYER 1</text>
+  </g>
+</g>
+</svg>

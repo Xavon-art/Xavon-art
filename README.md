@@ -27,7 +27,7 @@
 
 ### Hi, I'm Julius Matro 👋
 
-**Freelance automation &amp; SaaS builder** — Philippines 🇵🇭 · UTC+8
+**Freelance automation &amp; SaaS builder** — Cabanatuan City, Philippines 🇵🇭 · UTC+8
 
 I build **automations and SaaS websites that work for you** — turning the work you shouldn't repeat into clean, reliable systems that you fully own.
 
@@ -164,7 +164,7 @@ The web app you actually need — built to fit how you work, handed off ready to
   <a href="https://github.com/Xavon-art"><img src="https://img.shields.io/badge/GITHUB-Xavon--art-9bbc0f?style=for-the-badge&labelColor=0f380f&logo=github&logoColor=9bbc0f" alt="GitHub Xavon-art"></a>
 </p>
 
-<p align="center"><b>Open for work · Taking briefs for 2026 · Philippines (UTC+8)</b></p>
+<p align="center"><b>Open for work · Taking briefs for 2026 · Cabanatuan City, Philippines (UTC+8)</b></p>
 
 <div align="center">
   <img src="assets/footer.svg" width="100%" alt="Thanks for playing. Press Start on your next project.">

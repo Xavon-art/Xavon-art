@@ -52,7 +52,7 @@
 
   <!-- HUD -->
   <text x="40" y="34" fill="#f5f23d" font-size="13" letter-spacing="2" class="blink">&#9664; INSERT COIN</text>
-  <text x="1160" y="34" fill="#9bbc0f" font-size="13" letter-spacing="2" text-anchor="end">HI-SCORE 2026 &#183; MANILA, PH (UTC+8)</text>
+  <text x="1160" y="34" fill="#9bbc0f" font-size="13" letter-spacing="2" text-anchor="end">HI-SCORE 2026 &#183; CABANATUAN, PH (UTC+8)</text>
   <rect x="40" y="46" width="1120" height="2" fill="#1d4a24"/>
 
   <!-- Left text block -->
